@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">Allwin Sahayam Joe - Software Engineer</title>
+<desc id="desc">Blue and purple banner featuring React and full stack development.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101c3a"/><stop offset=".55" stop-color="#20265b"/><stop offset="1" stop-color="#482a79"/></linearGradient>
+  <linearGradient id="accent"><stop stop-color="#67e8f9"/><stop offset="1" stop-color="#c4b5fd"/></linearGradient>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#a5b4fc" opacity=".12"/></pattern>
+</defs>
+<rect width="1200" height="320" rx="20" fill="url(#bg)"/>
+<rect width="1200" height="320" rx="20" fill="url(#dots)"/>
+<circle cx="1120" cy="30" r="210" fill="#8b5cf6" opacity=".08"/>
+<circle cx="1080" cy="310" r="200" fill="none" stroke="#a78bfa" opacity=".15"/>
+<circle cx="1080" cy="310" r="160" fill="none" stroke="#a78bfa" opacity=".1"/>
+<rect x="58" y="58" width="42" height="4" rx="2" fill="url(#accent)"/>
+<text x="58" y="99" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600" letter-spacing="3" fill="#a5b4fc">FRONTEND + FULL STACK</text>
+<text x="54" y="163" font-family="Segoe UI,Arial,sans-serif" font-size="49" font-weight="700" fill="#fff">Allwin Sahayam Joe</text>
+<text x="58" y="207" font-family="Segoe UI,Arial,sans-serif" font-size="21" fill="#cbd5e1">Software Engineer at 10xscale.ai</text>
+<text x="58" y="258" font-family="Segoe UI,Arial,sans-serif" font-size="16" fill="#a5f3fc">React</text>
+<circle cx="118" cy="253" r="2" fill="#a5b4fc"/>
+<text x="134" y="258" font-family="Segoe UI,Arial,sans-serif" font-size="16" fill="#c4b5fd">JavaScript</text>
+<circle cx="225" cy="253" r="2" fill="#a5b4fc"/>
+<text x="241" y="258" font-family="Segoe UI,Arial,sans-serif" font-size="16" fill="#a5f3fc">Java</text>
+<circle cx="291" cy="253" r="2" fill="#a5b4fc"/>
+<text x="307" y="258" font-family="Segoe UI,Arial,sans-serif" font-size="16" fill="#c4b5fd">Python</text>
+<g transform="translate(790 67)">
+ <rect width="350" height="191" rx="14" fill="#0d142c" stroke="#818cf8" stroke-opacity=".4"/>
+ <path d="M0 40H350" stroke="#334155"/>
+ <circle cx="22" cy="21" r="5" fill="#f472b6"/><circle cx="40" cy="21" r="5" fill="#fbbf24"/><circle cx="58" cy="21" r="5" fill="#5eead4"/>
+ <text x="22" y="79" font-family="Consolas,monospace" font-size="17" fill="#c4b5fd">const developer = {</text>
+ <text x="42" y="111" font-family="Consolas,monospace" font-size="16" fill="#a5f3fc">focus: 'frontend',</text>
+ <text x="42" y="142" font-family="Consolas,monospace" font-size="16" fill="#cbd5e1">mindset: 'keep building'</text>
+ <text x="22" y="173" font-family="Consolas,monospace" font-size="17" fill="#c4b5fd">};</text>
+</g>
+</svg>

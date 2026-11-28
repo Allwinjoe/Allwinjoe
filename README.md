@@ -1,62 +1,70 @@
-# Allwin Sahayam Joe
+<p align="center">
+  <img src="./assets/banner.svg" width="100%" alt="Allwin Sahayam Joe — Software Engineer at 10xscale.ai, focused on frontend and full stack development" />
+</p>
 
-**Software Engineer at 10xscale.ai | Frontend and Full Stack Development**
+<p align="center">
+  <img src="./assets/typing.gif" width="100%" alt="Building responsive React interfaces, connecting frontends with reliable APIs, and working with Java, Python and SQL" />
+</p>
 
-I build responsive web applications with React and JavaScript, with experience in Java, Spring Boot, Python, and relational databases. My work spans reusable UI components, REST API integration, frontend performance, and automated data collection.
+<p align="center">
+  <a href="https://www.linkedin.com/in/allwin-sahayam-joe-4b502b237/"><img src="./assets/linkedin.svg" height="40" alt="Connect on LinkedIn" /></a>
+  &nbsp;
+  <a href="https://tkm-pkv.vercel.app"><img src="./assets/website.svg" height="40" alt="Visit my live website" /></a>
+</p>
 
-[LinkedIn](https://www.linkedin.com/in/allwin-sahayam-joe-4b502b237/) · [Live website](https://tkm-pkv.vercel.app)
+## A little about me
 
-## About me
+I'm a **Software Engineer at 10xscale.ai**, building responsive web applications with **React and JavaScript**. I work on reusable components, REST API integrations, frontend performance, and production issue resolution.
 
-- Software Engineer at **10xscale.ai**, contributing to education, upskilling, and resume-building applications.
-- Previously a Backend Developer Intern, building Python automation and job data pipelines with Selenium, Playwright, and PostgreSQL.
-- B.Tech in **Artificial Intelligence and Data Science**, Francis Xavier Engineering College, 2025.
-- Interested in maintainable frontend architecture, accessible interfaces, and reliable API integrations.
+- **Current work:** education, upskilling, and resume-building applications.
+- **Backend experience:** Java and Spring Boot applications, plus Python automation and job data pipelines.
+- **Education:** B.Tech in Artificial Intelligence and Data Science, Francis Xavier Engineering College, 2025.
+- **What I care about:** maintainable code, accessible interfaces, and a smooth user experience.
 
-## Technical skills
+## My toolkit
 
-| Area | Technologies |
-| --- | --- |
-| Frontend | React, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS, Vite |
-| State and server data | Redux, RTK Query, Redux Thunk, TanStack Query, React Context API |
-| Backend | Java, Spring Boot, Spring Security, Python, FastAPI, REST APIs |
-| Databases | PostgreSQL, MySQL, Spring Data JPA |
-| Automation | Selenium, Playwright |
-| Development tools | Git, GitHub, Postman, Swagger / OpenAPI, Vercel |
+**Frontend**
 
-## Selected work
+<img src="./assets/frontend-icons.svg" alt="React, JavaScript, HTML, CSS, Tailwind CSS, Vite and Redux" />
 
-### Village Church Website
+React · JavaScript ES6+ · HTML5 · CSS3 · Tailwind CSS · Vite · Redux  
+State and server data: RTK Query, Redux Thunk, TanStack Query, React Context API
 
-A freelance website for community announcements and events. Designed responsive layouts with React and Tailwind CSS, and deployed the application on Vercel.
+**Backend and databases**
 
-**Stack:** React, Tailwind CSS, Vercel  
-[Visit the website](https://tkm-pkv.vercel.app)
+<img src="./assets/backend-icons.svg" alt="Java, Spring, Python, FastAPI, PostgreSQL and MySQL" />
 
-### Education and Upskilling Platform
+Java · Spring Boot · Spring Security · Python · FastAPI · PostgreSQL · MySQL  
+REST APIs · Spring Data JPA
 
-Contributed responsive React components, integrated APIs for content and authentication flows, and resolved UI and API integration issues. Worked with backend developers to support consistent data handling.
+**Development and automation**
 
-**Stack:** React, JavaScript, Tailwind CSS, REST APIs
+<img src="./assets/tools-icons.svg" alt="Git, GitHub, Selenium, Postman and Vercel" />
 
-### Resume Builder Platform
+Git · GitHub · Selenium · Playwright · Postman · Swagger / OpenAPI · Vercel
 
-Developed dynamic React interfaces and reusable resume section components, with responsive CSS layouts for creating professional resumes.
+## Featured project
 
-**Stack:** React, CSS
+### Thirukalyana Matha Church Website
 
-### Job Aggregation Platform
+A freelance website for community announcements and events. I designed responsive layouts with React and Tailwind CSS, managed development, and deployed the application on Vercel.
 
-Built Python scraping workflows for dynamic job websites, handling pagination, sessions, and pop-ups. Normalized and validated listings for PostgreSQL storage, with error handling and retry mechanisms.
+<a href="https://tkm-pkv.vercel.app">
+  <img src="./assets/church-preview.jpg" width="100%" alt="Live preview of the Thirukalyana Matha Church website, showing the navigation and welcome section" />
+</a>
 
-**Stack:** Python, Selenium, Playwright, PostgreSQL
+**React · Tailwind CSS · Vercel**  
+[Explore the live website →](https://tkm-pkv.vercel.app)
 
-### E-commerce Web Application
+## More work
 
-Built a full stack application with REST APIs for products, users, carts, and orders. Used Spring Data JPA for persistence and Spring Security for authentication and role-based access control.
+| Project | My contribution | Technologies |
+| :--- | :--- | :--- |
+| **Education and Upskilling Platform** | Built responsive components, integrated content and authentication APIs, and resolved UI and integration issues. | React, JavaScript, Tailwind CSS, REST APIs |
+| **Resume Builder Platform** | Developed dynamic interfaces and reusable resume sections with responsive layouts. | React, CSS |
+| **Job Aggregation Platform** | Built scraping workflows with pagination, session handling, data validation, and retries. | Python, Selenium, Playwright, PostgreSQL |
+| **E-commerce Web Application** | Built product, user, cart, and order APIs with authentication and role-based access control. | Java, Spring Boot, Spring Security, Spring Data JPA, MySQL / PostgreSQL |
 
-**Stack:** Java, Spring Boot, Spring Security, Spring Data JPA, MySQL / PostgreSQL
+## Let's connect
 
-## Connect
-
-Find me on [LinkedIn](https://www.linkedin.com/in/allwin-sahayam-joe-4b502b237/).
+Find me on [LinkedIn](https://www.linkedin.com/in/allwin-sahayam-joe-4b502b237/) to talk about frontend development, full stack applications, or projects we're building.
