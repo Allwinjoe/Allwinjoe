@@ -18,6 +18,7 @@ I'm a **Software Engineer at 10xscale.ai**, building responsive web applications
 
 - **Current work:** education, upskilling, and resume-building applications.
 - **Backend experience:** Java and Spring Boot applications, plus Python automation and job data pipelines.
+- **AI project:** Resume Ranker, combining semantic matching and weighted scoring to compare resumes with job descriptions.
 - **Education:** B.Tech in Artificial Intelligence and Data Science, Francis Xavier Engineering College, 2025.
 - **What I care about:** maintainable code, accessible interfaces, and a smooth user experience.
 
@@ -43,7 +44,22 @@ REST APIs · Spring Data JPA
 
 Git · GitHub · Selenium · Playwright · Postman · Swagger / OpenAPI · Vercel
 
-## Featured project
+**AI and NLP**
+
+Sentence Transformers · Semantic similarity · TF-IDF · Cosine similarity
+
+## Featured projects
+
+### Resume Ranker
+
+An AI-powered resume ranking application that compares candidates with a job description and explains their scores.
+
+- Accepts resumes in PDF, DOCX, and TXT formats through a FastAPI web application.
+- Combines Sentence Transformer embeddings, skill matching, and TF-IDF similarity with signals for job titles, experience, location, and profile completeness.
+- Provides weighted scores and detailed justifications, including matched and missing skills.
+
+**Python · FastAPI · Sentence Transformers · TF-IDF · NLP**  
+[View repository (private) →](https://github.com/Allwinjoe/resume_ranker)
 
 ### Thirukalyana Matha Church Website
 
@@ -63,7 +79,6 @@ A freelance website for community announcements and events. I designed responsiv
 | **Education and Upskilling Platform** | Built responsive components, integrated content and authentication APIs, and resolved UI and integration issues. | React, JavaScript, Tailwind CSS, REST APIs |
 | **Resume Builder Platform** | Developed dynamic interfaces and reusable resume sections with responsive layouts. | React, CSS |
 | **Job Aggregation Platform** | Built scraping workflows with pagination, session handling, data validation, and retries. | Python, Selenium, Playwright, PostgreSQL |
-| **E-commerce Web Application** | Built product, user, cart, and order APIs with authentication and role-based access control. | Java, Spring Boot, Spring Security, Spring Data JPA, MySQL / PostgreSQL |
 
 ## Let's connect
 
